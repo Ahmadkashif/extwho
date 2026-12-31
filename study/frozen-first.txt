@@ -1,0 +1,7 @@
+2026-12-31T00:38:40Z
+04e9eea9410e7305b67f1c3a545fea24aa1b91b92c167357a8416a0819ffe948  src/extwho/__init__.py
+e3ef1a003a2502bb2f4a8ca33398bea5e48ad2bf6671cbf5d22af0a54b19ead0  src/extwho/model.py
+d03ecd5c53494a096d433bb4fb358f7dc2f28975891ce9fa865b4c81cce43a2f  src/extwho/words.py
+5dd38f9d4b3b6b75500e0b224700c715ba6768fc990df7c544553b2c5ef901d6  src/extwho/bundled/model.zip
+f567114327744d291e76f0d8de5e246ed36f13c0fc643a269e8d23360ebb4c61  data/train.zip
+5ec4848b00bf4deb2cb77f7526950df9d658ce1960b21f75cd38cd93ec5be7e1  scripts/score.py

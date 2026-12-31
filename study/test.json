@@ -1,0 +1,1978 @@
+{
+ "result": {
+  "questions": 408,
+  "files": 408,
+  "answered": 359,
+  "right": 351,
+  "forced best": 369,
+  "forced near": 363,
+  "forced often": 167,
+  "rules answered": 349,
+  "rules right": 349,
+  "rules then best": 396,
+  "no sample of the true language": 22,
+  "of these left open": 17,
+  "macro over ending and language": {
+   "extwho right": 0.8424,
+   "extwho wrong": 0.0287,
+   "nearest": 0.8741,
+   "rules": 0.8071
+  }
+ },
+ "each: questions, right, left open, wrong, nearest right, rules right": {
+  ".ash AGS Script": [
+   2,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  ".al AL": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".mod AMPL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".s ARM Assembly": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".as ActionScript": [
+   3,
+   1,
+   2,
+   0,
+   3,
+   3
+  ],
+  ".txt Adblock Filter List": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".lp Answer Set Programming": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".vhost ApacheConf": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  ".trigger Apex": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cls Apex": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".i Assembly": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  ".nas Assembly": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   0
+  ],
+  ".inc Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bas BASIC": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bas BBC BASIC": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".bf Beef": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".bb BlitzBasic": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bs Bluespec BH": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".b Brainfuck": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bs BrighterScript": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bst BuildStream": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".h C": [
+   13,
+   11,
+   2,
+   0,
+   11,
+   13
+  ],
+  ".cs C#": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".h C++": [
+   5,
+   4,
+   1,
+   0,
+   3,
+   5
+  ],
+  ".inc C++": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".re C++": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".clp CLIPS": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cue CUE": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".w CWeb": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   2
+  ],
+  ".cairo Cairo": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".cairo Cairo Zero": [
+   2,
+   1,
+   1,
+   0,
+   2,
+   2
+  ],
+  ".bb Clojure": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cp Component Pascal": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".d D": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".d DTrace": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".dsc Debian Package Control File": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   0
+  ],
+  ".dsc DenizenScript": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".x DirectX 3D File": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".e E": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".brd Eagle": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".html Ecmarkup": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  ".e Eiffel": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  ".ex Elixir": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".es Erlang": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ex Euphoria": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".e Euphoria": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".fs F#": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".fx FLUX": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ftl Fluent": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".for Formatted": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".f Fortran": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bi FreeBASIC": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bas FreeBASIC": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ftl FreeMarker": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".fr Frege": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".g G-code": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".gd GAP": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".g GAP": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".gd GDScript": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".frag GLSL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".shader GLSL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".gs Genie": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   1
+  ],
+  ".ncl Gerber Image": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".gts Glimmer TS": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".gs Gosu": [
+   2,
+   1,
+   0,
+   1,
+   1,
+   2
+  ],
+  ".gml Graph Modeling Language": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".cfg HAProxy": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".fx HLSL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".html HTML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".hh Hack": [
+   10,
+   10,
+   0,
+   0,
+   10,
+   10
+  ],
+  ".q HiveQL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bf HyPhy": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".pro IDL": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".frm INI": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  ".properties INI": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pro INI": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".j JASS": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".yy JSON": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ice JSON": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".json JSON": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".jq JSONiq": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".j Jasmin": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".properties Java Properties": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   2
+  ],
+  ".es JavaScript": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".gs JavaScript": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".mpl JetBrains MPS": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".k KFramework": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ks KerboScript": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   0
+  ],
+  ".brd KiCad Legacy Layout": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  ".sch KiCad Schematic": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ks Kickstart": [
+   3,
+   0,
+   3,
+   0,
+   0,
+   0
+  ],
+  ".ash KoLmafia ASH": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".b Limbo": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".mod Linux Kernel Module": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   0
+  ],
+  ".x Logos": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".m M": [
+   9,
+   9,
+   0,
+   0,
+   9,
+   9
+  ],
+  ".m4 M4": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".m MATLAB": [
+   15,
+   15,
+   0,
+   0,
+   15,
+   14
+  ],
+  ".ms MAXScript": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".scd Markdown": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".md Markdown": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  ".mps Mathematical Programming System": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".m Mercury": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".moo Mercury": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".ms MiniScript": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".yaml MiniYAML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".yml MiniYAML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".mo Modelica": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".mo Motoko": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".inc Motorola 68K Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".asm Motorola 68K Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".inc NASL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ncl NCL": [
+   9,
+   9,
+   0,
+   0,
+   9,
+   9
+  ],
+  ".nl NL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".nas Nasal": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".ncl Nickel": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".nr Noir": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".json OASv2-json": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".yaml OASv3-yaml": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ml OCaml": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   2
+  ],
+  ".msg OMNeT++ MSG": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".h Objective-C": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  ".m Objective-C": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   3
+  ],
+  ".mm Objective-C++": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   0
+  ],
+  ".j Objective-J": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".cl OpenCL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cls OpenEdge ABL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".p OpenEdge ABL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".php PHP": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  ".inc PHP": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".sql PLSQL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".prc PLSQL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".ddl PLSQL": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  ".sql PLpgSQL": [
+   3,
+   2,
+   0,
+   1,
+   2,
+   3
+  ],
+  ".inc POV-Ray SDL": [
+   5,
+   5,
+   0,
+   0,
+   5,
+   5
+  ],
+  ".inc Pascal": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".pp Pascal": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".inc Pawn": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  ".pm Perl": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".cgi Perl": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".pl Perl": [
+   4,
+   3,
+   1,
+   0,
+   4,
+   3
+  ],
+  ".al Perl": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".t Perl": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pkl Pickle": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".pkl Pkl": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".pbt PowerBuilder": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".pro Proguard": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pl Prolog": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".pro Prolog": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pbt Protocol Buffer Text Format": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".asc Public Key": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".pp Puppet": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cgi Python": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  ".rpy Python": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".spec Python": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".pro QMake": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".qs Qt Script": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".sip Quartus Simulation IP": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".bas QuickBASIC": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".r R": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".msg ROS Interface": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".x RPC": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pm Raku": [
+   4,
+   3,
+   1,
+   0,
+   3,
+   4
+  ],
+  ".t Raku": [
+   3,
+   2,
+   1,
+   0,
+   2,
+   2
+  ],
+  ".re Reason": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".r Rebol": [
+   2,
+   0,
+   2,
+   0,
+   1,
+   2
+  ],
+  ".reds Red": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".rpy Ren'Py": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  ".r Rez": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".v Rocq Prover": [
+   6,
+   6,
+   0,
+   0,
+   6,
+   6
+  ],
+  ".n Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".1x Roff": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".ms Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".3qt Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".rno Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".1in Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".3m Roff": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".3pm Roff Manpage": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".man Roff Manpage": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".3m Roff Manpage": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".3in Roff Manpage": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".rsc RouterOS Script": [
+   2,
+   1,
+   1,
+   0,
+   2,
+   2
+  ],
+  ".rs Rust": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".sql SQL": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".inc SQL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".star STAR": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".i SWIG": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".sls Salt": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".sc Scala": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".scm Scheme": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".sch Scheme": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".shader ShaderLab": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ice Slice": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".st Smalltalk": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".st StringTemplate": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  ".sc SuperCollider": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".sql TSQL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".vcf TSV": [
+   2,
+   0,
+   2,
+   0,
+   0,
+   2
+  ],
+  ".tsx TSX": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".cls TeX": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".tl Teal": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".txt Text": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".ncl Text": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".scm Tree-sitter Query": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".t Turing": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".ts TypeScript": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".tsp TypeSpec": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".mask Unity3D Asset": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".s Unix Assembly": [
+   2,
+   1,
+   1,
+   0,
+   2,
+   2
+  ],
+  ".uc UnrealScript": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  ".v V": [
+   3,
+   3,
+   0,
+   0,
+   3,
+   3
+  ],
+  ".bas VBA": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".cls VBA": [
+   2,
+   0,
+   2,
+   0,
+   2,
+   2
+  ],
+  ".v Verilog": [
+   3,
+   2,
+   1,
+   0,
+   3,
+   3
+  ],
+  ".vim Vim9 Script": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".cls Visual Basic 6.0": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   2
+  ],
+  ".mc Win32 Message File": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".nb Wolfram Language": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".m Wolfram Language": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".wlt Wolfram Language": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".toc World of Warcraft Addon Data": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".pm X PixMap": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".ncl XML": [
+   2,
+   2,
+   0,
+   0,
+   2,
+   2
+  ],
+  ".workflow XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".pluginspec XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".res XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".gml XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".csl XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".tsx XML": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".plist XML Property List": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".yaml YAML": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  ".yml YAML": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".yy Yacc": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".lsf lsFusion": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".svx mdsvex": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  ".q q": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".uc ucode": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".vcf vCard": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "wrong": [
+  [
+   ".vhost",
+   "ApacheConf",
+   "Nginx",
+   "samples/ApacheConf/apache.vhost"
+  ],
+  [
+   ".i",
+   "Assembly",
+   "Motorola 68K Assembly",
+   "samples/Assembly/3D_PRG.I"
+  ],
+  [
+   ".html",
+   "Ecmarkup",
+   "HTML",
+   "samples/Ecmarkup/spec.html"
+  ],
+  [
+   ".gs",
+   "Gosu",
+   "JavaScript",
+   "samples/Gosu/Ronin.gs"
+  ],
+  [
+   ".brd",
+   "KiCad Legacy Layout",
+   "Eagle",
+   "samples/KiCad Legacy Layout/tc14badge.brd"
+  ],
+  [
+   ".sql",
+   "PLpgSQL",
+   "SQL",
+   "samples/PLpgSQL/pg_cron.sql"
+  ],
+  [
+   ".rpy",
+   "Ren'Py",
+   "Python",
+   "samples/Ren'Py/example.rpy"
+  ],
+  [
+   ".st",
+   "StringTemplate",
+   "Smalltalk",
+   "samples/StringTemplate/ApiOverviewPage.st"
+  ]
+ ]
+}
