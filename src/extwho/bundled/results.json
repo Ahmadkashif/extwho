@@ -1,0 +1,3 @@
+{"measured": "2026-12-31",
+ "samples": {"n": 408, "answered": 359, "right": 351, "best": 369, "near": 363, "often": 167, "rules_answered": 349, "rules_right": 349, "rules_best": 396},
+ "rosetta": {"n": 4634, "files": 2665, "answered": 3295, "right": 3176, "best": 4046, "near": 3915, "often": 1477, "rules_answered": 2204, "rules_right": 1870, "rules_best": 3960}}

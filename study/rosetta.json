@@ -1,0 +1,1828 @@
+{
+ "result": {
+  "questions": 4634,
+  "files": 2665,
+  "answered": 3295,
+  "right": 3176,
+  "forced best": 4046,
+  "forced near": 3915,
+  "forced often": 1477,
+  "rules answered": 2204,
+  "rules right": 1870,
+  "rules then best": 3960,
+  "no sample of the true language": 0,
+  "of these left open": 0,
+  "macro over ending and language": {
+   "extwho right": 0.6872,
+   "extwho wrong": 0.0268,
+   "nearest": 0.8343,
+   "rules": 0.4144
+  }
+ },
+ "each: questions, right, left open, wrong, nearest right, rules right": {
+  ".mod AMPL": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  ".s ARM Assembly": [
+   40,
+   3,
+   17,
+   20,
+   1,
+   0
+  ],
+  ".as ActionScript": [
+   40,
+   36,
+   4,
+   0,
+   39,
+   35
+  ],
+  ".as AngelScript": [
+   2,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  ".cls Apex": [
+   40,
+   37,
+   3,
+   0,
+   40,
+   0
+  ],
+  ".s Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".asm Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".i Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".inc Assembly": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".b B": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   2
+  ],
+  ".bas B4X": [
+   4,
+   0,
+   4,
+   0,
+   3,
+   0
+  ],
+  ".bas BASIC": [
+   40,
+   13,
+   15,
+   12,
+   14,
+   20
+  ],
+  ".bas BBC BASIC": [
+   40,
+   9,
+   26,
+   5,
+   21,
+   18
+  ],
+  ".bf Beef": [
+   15,
+   12,
+   3,
+   0,
+   12,
+   8
+  ],
+  ".bf Befunge": [
+   40,
+   39,
+   1,
+   0,
+   40,
+   0
+  ],
+  ".b Brainfuck": [
+   40,
+   35,
+   5,
+   0,
+   37,
+   22
+  ],
+  ".bf Brainfuck": [
+   40,
+   35,
+   4,
+   1,
+   35,
+   22
+  ],
+  ".h C": [
+   40,
+   6,
+   34,
+   0,
+   37,
+   40
+  ],
+  ".cs C#": [
+   40,
+   39,
+   1,
+   0,
+   40,
+   29
+  ],
+  ".cake C#": [
+   40,
+   38,
+   2,
+   0,
+   40,
+   0
+  ],
+  ".inc C++": [
+   40,
+   37,
+   3,
+   0,
+   39,
+   0
+  ],
+  ".h C++": [
+   40,
+   36,
+   4,
+   0,
+   36,
+   39
+  ],
+  ".cp C++": [
+   40,
+   39,
+   1,
+   0,
+   40,
+   0
+  ],
+  ".hh C++": [
+   40,
+   39,
+   1,
+   0,
+   39,
+   0
+  ],
+  ".cake CoffeeScript": [
+   40,
+   36,
+   4,
+   0,
+   40,
+   0
+  ],
+  ".lisp Common Lisp": [
+   40,
+   23,
+   17,
+   0,
+   36,
+   17
+  ],
+  ".l Common Lisp": [
+   40,
+   25,
+   15,
+   0,
+   36,
+   16
+  ],
+  ".lsp Common Lisp": [
+   40,
+   23,
+   17,
+   0,
+   36,
+   17
+  ],
+  ".cp Component Pascal": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   0
+  ],
+  ".e E": [
+   40,
+   34,
+   6,
+   0,
+   34,
+   27
+  ],
+  ".e Eiffel": [
+   40,
+   39,
+   1,
+   0,
+   39,
+   36
+  ],
+  ".ex Elixir": [
+   40,
+   22,
+   18,
+   0,
+   33,
+   23
+  ],
+  ".es Erlang": [
+   40,
+   35,
+   5,
+   0,
+   37,
+   9
+  ],
+  ".e Euphoria": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   35
+  ],
+  ".ex Euphoria": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   36
+  ],
+  ".fs F#": [
+   40,
+   30,
+   10,
+   0,
+   37,
+   34
+  ],
+  ".fs Forth": [
+   40,
+   37,
+   3,
+   0,
+   40,
+   35
+  ],
+  ".f Forth": [
+   40,
+   38,
+   2,
+   0,
+   39,
+   35
+  ],
+  ".for Forth": [
+   40,
+   37,
+   3,
+   0,
+   38,
+   35
+  ],
+  ".fr Forth": [
+   40,
+   38,
+   2,
+   0,
+   39,
+   35
+  ],
+  ".f Fortran": [
+   40,
+   34,
+   6,
+   0,
+   39,
+   26
+  ],
+  ".for Fortran": [
+   40,
+   34,
+   6,
+   0,
+   39,
+   26
+  ],
+  ".bas FreeBASIC": [
+   40,
+   6,
+   33,
+   1,
+   11,
+   26
+  ],
+  ".bi FreeBASIC": [
+   40,
+   22,
+   17,
+   1,
+   36,
+   26
+  ],
+  ".fr Frege": [
+   11,
+   10,
+   1,
+   0,
+   11,
+   10
+  ],
+  ".gd GAP": [
+   40,
+   31,
+   9,
+   0,
+   39,
+   0
+  ],
+  ".tst GAP": [
+   40,
+   29,
+   11,
+   0,
+   35,
+   2
+  ],
+  ".gd GDScript": [
+   30,
+   30,
+   0,
+   0,
+   30,
+   30
+  ],
+  ".fs GLSL": [
+   9,
+   9,
+   0,
+   0,
+   9,
+   4
+  ],
+  ".frag GLSL": [
+   9,
+   6,
+   3,
+   0,
+   9,
+   0
+  ],
+  ".gs GLSL": [
+   9,
+   6,
+   3,
+   0,
+   9,
+   0
+  ],
+  ".gs Genie": [
+   34,
+   31,
+   3,
+   0,
+   31,
+   29
+  ],
+  ".p Gnuplot": [
+   40,
+   16,
+   24,
+   0,
+   32,
+   15
+  ],
+  ".plt Gnuplot": [
+   40,
+   16,
+   24,
+   0,
+   37,
+   0
+  ],
+  ".gs Gosu": [
+   27,
+   7,
+   17,
+   3,
+   17,
+   5
+  ],
+  ".hh Hack": [
+   2,
+   1,
+   1,
+   0,
+   2,
+   1
+  ],
+  ".php Hack": [
+   2,
+   0,
+   2,
+   0,
+   1,
+   1
+  ],
+  ".pro IDL": [
+   40,
+   28,
+   12,
+   0,
+   35,
+   6
+  ],
+  ".es JavaScript": [
+   40,
+   34,
+   6,
+   0,
+   37,
+   22
+  ],
+  ".frag JavaScript": [
+   40,
+   32,
+   8,
+   0,
+   39,
+   0
+  ],
+  ".gs JavaScript": [
+   40,
+   31,
+   9,
+   0,
+   38,
+   0
+  ],
+  ".b Limbo": [
+   26,
+   25,
+   1,
+   0,
+   26,
+   25
+  ],
+  ".m Limbo": [
+   26,
+   25,
+   1,
+   0,
+   25,
+   19
+  ],
+  ".fcgi Lua": [
+   40,
+   11,
+   28,
+   1,
+   25,
+   0
+  ],
+  ".m M": [
+   40,
+   28,
+   12,
+   0,
+   37,
+   18
+  ],
+  ".m MATLAB": [
+   40,
+   30,
+   10,
+   0,
+   35,
+   21
+  ],
+  ".ms MAXScript": [
+   40,
+   21,
+   18,
+   1,
+   29,
+   40
+  ],
+  ".m MUF": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  ".m Mercury": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   37
+  ],
+  ".moo Mercury": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   0
+  ],
+  ".ms MiniScript": [
+   40,
+   38,
+   2,
+   0,
+   39,
+   33
+  ],
+  ".mod Modula-2": [
+   40,
+   37,
+   3,
+   0,
+   36,
+   35
+  ],
+  ".moo Moocode": [
+   18,
+   16,
+   2,
+   0,
+   17,
+   0
+  ],
+  ".s Motorola 68K Assembly": [
+   40,
+   9,
+   31,
+   0,
+   29,
+   28
+  ],
+  ".asm Motorola 68K Assembly": [
+   40,
+   10,
+   30,
+   0,
+   27,
+   28
+  ],
+  ".i Motorola 68K Assembly": [
+   40,
+   10,
+   30,
+   0,
+   29,
+   28
+  ],
+  ".inc Motorola 68K Assembly": [
+   40,
+   10,
+   30,
+   0,
+   28,
+   28
+  ],
+  ".inc NASL": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  ".lisp NewLisp": [
+   40,
+   21,
+   18,
+   1,
+   33,
+   14
+  ],
+  ".lsp NewLisp": [
+   40,
+   21,
+   18,
+   1,
+   33,
+   14
+  ],
+  ".ml OCaml": [
+   40,
+   29,
+   11,
+   0,
+   39,
+   14
+  ],
+  ".h Objective-C": [
+   40,
+   33,
+   7,
+   0,
+   36,
+   21
+  ],
+  ".m Objective-C": [
+   40,
+   35,
+   5,
+   0,
+   38,
+   21
+  ],
+  ".cls OpenEdge ABL": [
+   40,
+   32,
+   8,
+   0,
+   34,
+   0
+  ],
+  ".p OpenEdge ABL": [
+   40,
+   32,
+   8,
+   0,
+   36,
+   27
+  ],
+  ".inc PHP": [
+   40,
+   29,
+   9,
+   2,
+   34,
+   20
+  ],
+  ".php PHP": [
+   40,
+   31,
+   8,
+   1,
+   32,
+   20
+  ],
+  ".fcgi PHP": [
+   40,
+   26,
+   10,
+   4,
+   32,
+   0
+  ],
+  ".ddl PLSQL": [
+   40,
+   31,
+   7,
+   2,
+   34,
+   0
+  ],
+  ".prc PLSQL": [
+   40,
+   31,
+   7,
+   2,
+   34,
+   0
+  ],
+  ".sql PLSQL": [
+   40,
+   20,
+   15,
+   5,
+   28,
+   0
+  ],
+  ".sql PLpgSQL": [
+   9,
+   3,
+   5,
+   1,
+   6,
+   5
+  ],
+  ".inc Pascal": [
+   40,
+   37,
+   3,
+   0,
+   38,
+   36
+  ],
+  ".fcgi Perl": [
+   40,
+   37,
+   3,
+   0,
+   38,
+   0
+  ],
+  ".pl Perl": [
+   40,
+   21,
+   18,
+   1,
+   35,
+   25
+  ],
+  ".cgi Perl": [
+   40,
+   38,
+   2,
+   0,
+   38,
+   0
+  ],
+  ".pm Perl": [
+   40,
+   21,
+   18,
+   1,
+   35,
+   25
+  ],
+  ".t Perl": [
+   40,
+   21,
+   18,
+   1,
+   35,
+   25
+  ],
+  ".l PicoLisp": [
+   40,
+   22,
+   16,
+   2,
+   33,
+   20
+  ],
+  ".plt Prolog": [
+   40,
+   36,
+   4,
+   0,
+   39,
+   10
+  ],
+  ".pro Prolog": [
+   40,
+   36,
+   4,
+   0,
+   36,
+   29
+  ],
+  ".pl Prolog": [
+   40,
+   34,
+   6,
+   0,
+   37,
+   31
+  ],
+  ".fcgi Python": [
+   40,
+   28,
+   12,
+   0,
+   32,
+   0
+  ],
+  ".cgi Python": [
+   40,
+   31,
+   9,
+   0,
+   33,
+   0
+  ],
+  ".spec Python": [
+   40,
+   35,
+   5,
+   0,
+   35,
+   0
+  ],
+  ".bas QuickBASIC": [
+   40,
+   29,
+   9,
+   2,
+   35,
+   36
+  ],
+  ".bi QuickBASIC": [
+   40,
+   37,
+   1,
+   2,
+   37,
+   36
+  ],
+  ".pl Raku": [
+   40,
+   26,
+   14,
+   0,
+   30,
+   6
+  ],
+  ".pm Raku": [
+   40,
+   26,
+   14,
+   0,
+   30,
+   6
+  ],
+  ".t Raku": [
+   40,
+   26,
+   14,
+   0,
+   29,
+   1
+  ],
+  ".fcgi Ruby": [
+   40,
+   31,
+   9,
+   0,
+   34,
+   0
+  ],
+  ".spec Ruby": [
+   40,
+   32,
+   8,
+   0,
+   37,
+   0
+  ],
+  ".inc SQL": [
+   40,
+   32,
+   8,
+   0,
+   39,
+   0
+  ],
+  ".ddl SQL": [
+   40,
+   24,
+   11,
+   5,
+   32,
+   0
+  ],
+  ".prc SQL": [
+   40,
+   24,
+   11,
+   5,
+   32,
+   0
+  ],
+  ".sql SQL": [
+   40,
+   14,
+   16,
+   10,
+   25,
+   29
+  ],
+  ".sql SQLPL": [
+   40,
+   8,
+   15,
+   17,
+   18,
+   1
+  ],
+  ".sc Scala": [
+   40,
+   38,
+   2,
+   0,
+   40,
+   15
+  ],
+  ".tst Scilab": [
+   40,
+   13,
+   27,
+   0,
+   27,
+   40
+  ],
+  ".cs Smalltalk": [
+   40,
+   27,
+   12,
+   1,
+   35,
+   3
+  ],
+  ".ml Standard ML": [
+   40,
+   8,
+   32,
+   0,
+   32,
+   9
+  ],
+  ".sc SuperCollider": [
+   40,
+   20,
+   20,
+   0,
+   33,
+   1
+  ],
+  ".sql TSQL": [
+   20,
+   9,
+   8,
+   3,
+   4,
+   11
+  ],
+  ".t Terra": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  ".t Turing": [
+   9,
+   9,
+   0,
+   0,
+   9,
+   3
+  ],
+  ".v V": [
+   40,
+   37,
+   3,
+   0,
+   37,
+   31
+  ],
+  ".cls VBA": [
+   40,
+   13,
+   27,
+   0,
+   26,
+   0
+  ],
+  ".bas VBA": [
+   40,
+   12,
+   27,
+   1,
+   26,
+   9
+  ],
+  ".frm VBA": [
+   40,
+   13,
+   27,
+   0,
+   26,
+   0
+  ],
+  ".vba VBA": [
+   40,
+   39,
+   1,
+   0,
+   39,
+   40
+  ],
+  ".v Verilog": [
+   40,
+   40,
+   0,
+   0,
+   40,
+   34
+  ],
+  ".vba Vim script": [
+   40,
+   19,
+   21,
+   0,
+   31,
+   0
+  ],
+  ".cls Visual Basic 6.0": [
+   40,
+   3,
+   36,
+   1,
+   20,
+   0
+  ],
+  ".bas Visual Basic 6.0": [
+   40,
+   3,
+   36,
+   1,
+   21,
+   1
+  ],
+  ".frm Visual Basic 6.0": [
+   40,
+   3,
+   36,
+   1,
+   21,
+   0
+  ],
+  ".m Wolfram Language": [
+   40,
+   26,
+   14,
+   0,
+   32,
+   2
+  ]
+ },
+ "wrong": [
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Strip-block-comments/ARM-Assembly/strip-block-comments.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Comments/ARM-Assembly/comments.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/SHA-256/ARM-Assembly/sha-256.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Sort-an-integer-array/ARM-Assembly/sort-an-integer-array.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Address-of-a-variable/ARM-Assembly/address-of-a-variable.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/SHA-1/ARM-Assembly/sha-1-2.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Abundant-odd-numbers/ARM-Assembly/abundant-odd-numbers.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/XML-Input/ARM-Assembly/xml-input.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Environment-variables/ARM-Assembly/environment-variables.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Tau-function/ARM-Assembly/tau-function.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Delete-a-file/ARM-Assembly/delete-a-file.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Binary-strings/ARM-Assembly/binary-strings.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Variable-size-Set/ARM-Assembly/variable-size-set-1.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Abundant-deficient-and-perfect-number-classifications/ARM-Assembly/abundant-deficient-and-perfect-number-classifications.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/ABC-problem/ARM-Assembly/abc-problem.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Pseudo-random-numbers-Middle-square-method/ARM-Assembly/pseudo-random-numbers-middle-square-method.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/XML-XPath/ARM-Assembly/xml-xpath.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Sorting-algorithms-Merge-sort/ARM-Assembly/sorting-algorithms-merge-sort.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/24-game-Solve/ARM-Assembly/24-game-solve.arm"
+  ],
+  [
+   ".s",
+   "ARM Assembly",
+   "Unix Assembly",
+   "Task/Take-notes-on-the-command-line/ARM-Assembly/take-notes-on-the-command-line.arm"
+  ],
+  [
+   ".as",
+   "AngelScript",
+   "ActionScript",
+   "Task/Hello-world-Text/AngelScript/hello-world-text.angel"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Terminal-control-Clear-the-screen/BASIC/terminal-control-clear-the-screen.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Loops-N-plus-one-half/BASIC/loops-n-plus-one-half.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Perfect-numbers/BASIC/perfect-numbers.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "BBC BASIC",
+   "Task/Sierpinski-triangle-Graphical/BASIC/sierpinski-triangle-graphical.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Greatest-element-of-a-list/BASIC/greatest-element-of-a-list.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Walk-a-directory-Non-recursively/BASIC/walk-a-directory-non-recursively.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/CSV-data-manipulation/BASIC/csv-data-manipulation.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Dragon-curve/BASIC/dragon-curve.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Catalan-numbers/BASIC/catalan-numbers.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Roots-of-unity/BASIC/roots-of-unity.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "QuickBASIC",
+   "Task/Strip-control-codes-and-extended-characters-from-a-string/BASIC/strip-control-codes-and-extended-characters-from-a-string.basic"
+  ],
+  [
+   ".bas",
+   "BASIC",
+   "FreeBASIC",
+   "Task/Sum-and-product-of-an-array/BASIC/sum-and-product-of-an-array.basic"
+  ],
+  [
+   ".bas",
+   "BBC BASIC",
+   "QuickBASIC",
+   "Task/SHA-256/BBC-BASIC/sha-256-1.basic"
+  ],
+  [
+   ".bas",
+   "BBC BASIC",
+   "QuickBASIC",
+   "Task/Partial-function-application/BBC-BASIC/partial-function-application.basic"
+  ],
+  [
+   ".bas",
+   "BBC BASIC",
+   "QuickBASIC",
+   "Task/Remove-duplicate-elements/BBC-BASIC/remove-duplicate-elements.basic"
+  ],
+  [
+   ".bas",
+   "BBC BASIC",
+   "QuickBASIC",
+   "Task/General-FizzBuzz/BBC-BASIC/general-fizzbuzz.basic"
+  ],
+  [
+   ".bas",
+   "BBC BASIC",
+   "QuickBASIC",
+   "Task/Hello-world-Newline-omission/BBC-BASIC/hello-world-newline-omission.basic"
+  ],
+  [
+   ".bf",
+   "Brainfuck",
+   "Befunge",
+   "Task/Read-entire-file/Brainf---/read-entire-file.bf"
+  ],
+  [
+   ".bi",
+   "FreeBASIC",
+   "QuickBASIC",
+   "Task/Conditional-structures/FreeBASIC/conditional-structures-7.basic"
+  ],
+  [
+   ".bas",
+   "FreeBASIC",
+   "VBA",
+   "Task/Loops-Do-while/FreeBASIC/loops-do-while.basic"
+  ],
+  [
+   ".gs",
+   "Gosu",
+   "Genie",
+   "Task/Array-concatenation/Gosu/array-concatenation.gosu"
+  ],
+  [
+   ".gs",
+   "Gosu",
+   "Genie",
+   "Task/JSON/Gosu/json-5.gosu"
+  ],
+  [
+   ".gs",
+   "Gosu",
+   "Genie",
+   "Task/JSON/Gosu/json-8.gosu"
+  ],
+  [
+   ".fcgi",
+   "Lua",
+   "Ruby",
+   "Task/Day-of-the-week/Lua/day-of-the-week-1.lua"
+  ],
+  [
+   ".ms",
+   "MAXScript",
+   "MiniScript",
+   "Task/Guess-the-number-With-feedback/MAXScript/guess-the-number-with-feedback-2.max"
+  ],
+  [
+   ".lisp",
+   "NewLisp",
+   "Common Lisp",
+   "Task/Flatten-a-list/NewLISP/flatten-a-list.l"
+  ],
+  [
+   ".lsp",
+   "NewLisp",
+   "Common Lisp",
+   "Task/Flatten-a-list/NewLISP/flatten-a-list.l"
+  ],
+  [
+   ".fcgi",
+   "PHP",
+   "Shell",
+   "Task/Hostname/PHP/hostname-2.php"
+  ],
+  [
+   ".fcgi",
+   "PHP",
+   "Shell",
+   "Task/MD5/PHP/md5.php"
+  ],
+  [
+   ".inc",
+   "PHP",
+   "HTML",
+   "Task/String-matching/PHP/string-matching-1.php"
+  ],
+  [
+   ".inc",
+   "PHP",
+   "Pawn",
+   "Task/A+B/PHP/a+b-2.php"
+  ],
+  [
+   ".fcgi",
+   "PHP",
+   "Shell",
+   "Task/Formatted-numeric-output/PHP/formatted-numeric-output-1.php"
+  ],
+  [
+   ".fcgi",
+   "PHP",
+   "Shell",
+   "Task/Arrays/PHP/arrays-10.php"
+  ],
+  [
+   ".php",
+   "PHP",
+   "Hack",
+   "Task/Abstract-type/PHP/abstract-type-1.php"
+  ],
+  [
+   ".sql",
+   "PLSQL",
+   "TSQL",
+   "Task/String-length/PL-SQL/string-length-2.sql"
+  ],
+  [
+   ".ddl",
+   "PLSQL",
+   "SQL",
+   "Task/Comments/PL-SQL/comments-1.sql"
+  ],
+  [
+   ".prc",
+   "PLSQL",
+   "SQL",
+   "Task/Comments/PL-SQL/comments-1.sql"
+  ],
+  [
+   ".sql",
+   "PLSQL",
+   "SQL",
+   "Task/Comments/PL-SQL/comments-1.sql"
+  ],
+  [
+   ".sql",
+   "PLSQL",
+   "TSQL",
+   "Task/Empty-program/PL-SQL/empty-program.sql"
+  ],
+  [
+   ".sql",
+   "PLSQL",
+   "TSQL",
+   "Task/String-length/PL-SQL/string-length-1.sql"
+  ],
+  [
+   ".ddl",
+   "PLSQL",
+   "SQL",
+   "Task/Sieve-of-Eratosthenes/PL-SQL/sieve-of-eratosthenes-2.sql"
+  ],
+  [
+   ".prc",
+   "PLSQL",
+   "SQL",
+   "Task/Sieve-of-Eratosthenes/PL-SQL/sieve-of-eratosthenes-2.sql"
+  ],
+  [
+   ".sql",
+   "PLSQL",
+   "SQL",
+   "Task/Sieve-of-Eratosthenes/PL-SQL/sieve-of-eratosthenes-2.sql"
+  ],
+  [
+   ".sql",
+   "PLpgSQL",
+   "SQL",
+   "Task/Fractal-tree/PL-pgSQL/fractal-tree-1.sql"
+  ],
+  [
+   ".pl",
+   "Perl",
+   "Raku",
+   "Task/Input-loop/Perl/input-loop-2.pl"
+  ],
+  [
+   ".pm",
+   "Perl",
+   "Raku",
+   "Task/Input-loop/Perl/input-loop-2.pl"
+  ],
+  [
+   ".t",
+   "Perl",
+   "Raku",
+   "Task/Input-loop/Perl/input-loop-2.pl"
+  ],
+  [
+   ".l",
+   "PicoLisp",
+   "Common Lisp",
+   "Task/Subtractive-generator/PicoLisp/subtractive-generator-2.l"
+  ],
+  [
+   ".l",
+   "PicoLisp",
+   "Common Lisp",
+   "Task/Loops-Downward-for/PicoLisp/loops-downward-for-2.l"
+  ],
+  [
+   ".bas",
+   "QuickBASIC",
+   "FreeBASIC",
+   "Task/Sorting-algorithms-Gnome-sort/QuickBASIC/sorting-algorithms-gnome-sort.basic"
+  ],
+  [
+   ".bi",
+   "QuickBASIC",
+   "FreeBASIC",
+   "Task/Sorting-algorithms-Gnome-sort/QuickBASIC/sorting-algorithms-gnome-sort.basic"
+  ],
+  [
+   ".bas",
+   "QuickBASIC",
+   "FreeBASIC",
+   "Task/Loops-Downward-for/QuickBASIC/loops-downward-for.basic"
+  ],
+  [
+   ".bi",
+   "QuickBASIC",
+   "FreeBASIC",
+   "Task/Loops-Downward-for/QuickBASIC/loops-downward-for.basic"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "SQLPL",
+   "Task/Determine-if-a-string-is-numeric/SQL/determine-if-a-string-is-numeric.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "TSQL",
+   "Task/Array-length/SQL/array-length.sql"
+  ],
+  [
+   ".ddl",
+   "SQL",
+   "PLSQL",
+   "Task/Set-consolidation/SQL/set-consolidation.sql"
+  ],
+  [
+   ".prc",
+   "SQL",
+   "PLSQL",
+   "Task/Set-consolidation/SQL/set-consolidation.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "PLSQL",
+   "Task/Set-consolidation/SQL/set-consolidation.sql"
+  ],
+  [
+   ".ddl",
+   "SQL",
+   "PLSQL",
+   "Task/Babbage-problem/SQL/babbage-problem.sql"
+  ],
+  [
+   ".prc",
+   "SQL",
+   "PLSQL",
+   "Task/Babbage-problem/SQL/babbage-problem.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "TSQL",
+   "Task/FizzBuzz/SQL/fizzbuzz-1.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "TSQL",
+   "Task/100-doors/SQL/100-doors-1.sql"
+  ],
+  [
+   ".ddl",
+   "SQL",
+   "PLSQL",
+   "Task/Gapful-numbers/SQL/gapful-numbers.sql"
+  ],
+  [
+   ".prc",
+   "SQL",
+   "PLSQL",
+   "Task/Gapful-numbers/SQL/gapful-numbers.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "PLSQL",
+   "Task/Gapful-numbers/SQL/gapful-numbers.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "SQLPL",
+   "Task/String-case/SQL/string-case.sql"
+  ],
+  [
+   ".ddl",
+   "SQL",
+   "PLSQL",
+   "Task/Greatest-common-divisor/SQL/greatest-common-divisor-1.sql"
+  ],
+  [
+   ".prc",
+   "SQL",
+   "PLSQL",
+   "Task/Greatest-common-divisor/SQL/greatest-common-divisor-1.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "PLSQL",
+   "Task/Greatest-common-divisor/SQL/greatest-common-divisor-1.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "TSQL",
+   "Task/Factorial/SQL/factorial.sql"
+  ],
+  [
+   ".ddl",
+   "SQL",
+   "PLSQL",
+   "Task/Range-consolidation/SQL/range-consolidation.sql"
+  ],
+  [
+   ".prc",
+   "SQL",
+   "PLSQL",
+   "Task/Range-consolidation/SQL/range-consolidation.sql"
+  ],
+  [
+   ".sql",
+   "SQL",
+   "PLSQL",
+   "Task/Range-consolidation/SQL/range-consolidation.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Hello-world-Text/SQL-PL/hello-world-text-1.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/String-case/SQL-PL/string-case.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/Comments/SQL-PL/comments-1.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Integer-comparison/SQL-PL/integer-comparison-1.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/Substring/SQL-PL/substring.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/Table-creation/SQL-PL/table-creation.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Create-a-file/SQL-PL/create-a-file.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/String-length/SQL-PL/string-length-2.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "PLSQL",
+   "Task/Comments/SQL-PL/comments-2.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/Here-document/SQL-PL/here-document-3.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "SQL",
+   "Task/Documentation/SQL-PL/documentation.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Repeat-a-string/SQL-PL/repeat-a-string.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Hostname/SQL-PL/hostname.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Test-a-function/SQL-PL/test-a-function.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/4-rings-or-4-squares-puzzle/SQL-PL/4-rings-or-4-squares-puzzle.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Empty-program/SQL-PL/empty-program-1.sql"
+  ],
+  [
+   ".sql",
+   "SQLPL",
+   "TSQL",
+   "Task/Associative-array-Creation/SQL-PL/associative-array-creation.sql"
+  ],
+  [
+   ".cs",
+   "Smalltalk",
+   "C#",
+   "Task/Reflection-List-properties/Smalltalk/reflection-list-properties-2.st"
+  ],
+  [
+   ".sql",
+   "TSQL",
+   "SQL",
+   "Task/Table-creation-Postal-addresses/Transact-SQL/table-creation-postal-addresses.sql"
+  ],
+  [
+   ".sql",
+   "TSQL",
+   "SQL",
+   "Task/Repeat-a-string/Transact-SQL/repeat-a-string.sql"
+  ],
+  [
+   ".sql",
+   "TSQL",
+   "SQL",
+   "Task/Hello-world-Newline-omission/Transact-SQL/hello-world-newline-omission-2.sql"
+  ],
+  [
+   ".bas",
+   "VBA",
+   "FreeBASIC",
+   "Task/Reverse-a-string/VBA/reverse-a-string-1.vba"
+  ],
+  [
+   ".cls",
+   "Visual Basic 6.0",
+   "VBA",
+   "Task/Roman-numerals-Encode/Visual-Basic/roman-numerals-encode.vb"
+  ],
+  [
+   ".bas",
+   "Visual Basic 6.0",
+   "VBA",
+   "Task/Roman-numerals-Encode/Visual-Basic/roman-numerals-encode.vb"
+  ],
+  [
+   ".frm",
+   "Visual Basic 6.0",
+   "VBA",
+   "Task/Roman-numerals-Encode/Visual-Basic/roman-numerals-encode.vb"
+  ]
+ ]
+}
